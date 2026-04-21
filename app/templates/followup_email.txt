@@ -1,0 +1,6 @@
+Hi {{ name }},
+
+Just checking in on my previous note.
+If improving your pipeline is relevant, happy to share a quick plan.
+
+Would next week work for a short call?
