@@ -1,0 +1,9 @@
+Hi {{ name }},
+
+I came across your business and noticed you may benefit from {{ service }} support.
+We help teams improve conversion and reduce manual workload quickly.
+
+{{ cta }}
+
+Best regards,
+Growth Team
